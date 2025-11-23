@@ -1,0 +1,1684 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/8/untitled-ontology-637#"
+     xml:base="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/8/untitled-ontology-637"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:terms="http://purl.org/dc/terms/"
+     xmlns:DementiaOntology="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology">
+        <rdfs:comment xml:lang="en">This dementia care ontology containsconcepts and relationships in the domain of dementia, addressing the provision of care for people diagnosed with dementia. It has been developed specifically for ISIT906 students to complete Assignment 3.</rdfs:comment>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#dataEntryPerson -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#dataEntryPerson"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#caresFor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#caresFor">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isCaredBy"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Caregiver"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PersonWithDementia"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#conducts -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#conducts">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isConductedBy"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareActivity"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasBackground -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasBackground">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isBackgroundOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BackgroundOfPerson"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasCareGoal -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasCareGoal">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isCareGoalOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareGoal"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasDementia -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasDementia">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isDementiaOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Dementia"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasDementiaCareOutcome -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasDementiaCareOutcome">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isDementiaCareOutcomeOf"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareOutcome"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasDementiaEtiology -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasDementiaEtiology">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Dementia"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaEtiology"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasDementiaImpact -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasDementiaImpact">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Dementia"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaImpact"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasDementiaSymptom -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasDementiaSymptom">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isDementiaSymptomOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PersonWithDementia"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaSymptom"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasFamilyMember -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasFamilyMember">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isFamilyMemberOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PersonWithDementia"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#FamilyMember"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasGender -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasGender">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasBackground"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isGenderOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Gender"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasMedication -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasMedication">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isMedicationOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Medication"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasTargetPerson -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasTargetPerson">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isTargetPersonOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareActivity"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PersonWithDementia"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isBackgroundOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isBackgroundOf">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BackgroundOfPerson"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isCareGoalOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isCareGoalOf">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareGoal"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isCaredBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isCaredBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PersonWithDementia"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Caregiver"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isConductedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isConductedBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareActivity"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isDementiaCareOutcomeOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isDementiaCareOutcomeOf">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareOutcome"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isDementiaOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isDementiaOf">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Dementia"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isDementiaSymptomOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isDementiaSymptomOf">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaSymptom"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PersonWithDementia"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isFamilyMemberOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isFamilyMemberOf">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#FamilyMember"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PersonWithDementia"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isGenderOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isGenderOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isBackgroundOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Gender"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isMedicationOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isMedicationOf">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Medication"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isTargetPersonOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isTargetPersonOf">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PersonWithDementia"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareActivity"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isTreatedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#isTreatedBy">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#treats"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaSymptom"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareIntervention"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#providesBackgroundInformation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#providesBackgroundInformation">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BackgroundOfPerson"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#treats -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#treats">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareIntervention"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaSymptom"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasAge -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasAge">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasEndTime -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasEndTime">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="en">has Name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasPhoneNumber -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasPhoneNumber">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasStartTime -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasStartTime">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasTime -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasTime">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Aggression -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Aggression">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BehaviouralAndPsychologicalSymptomsOfDementia"/>
+        <rdfs:comment xml:lang="en">It refers to hostile or violent behaviour, often involving physical or verbal actions intended to harm others, e.g., physically hitting another person, and biting another person.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Agitation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Agitation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BehaviouralAndPsychologicalSymptomsOfDementia"/>
+        <rdfs:comment xml:lang="en">Agitation symptoms in individuals with dementia can manifest in various ways and may include both verbal and behavioural expressions of nervousness, or distress.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Anxiety -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Anxiety">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BehaviouralAndPsychologicalSymptomsOfDementia"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Apathy -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Apathy">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BehaviouralAndPsychologicalSymptomsOfDementia"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Aromatherapy -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Aromatherapy">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#SensoryStimulation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ArtTherapy -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ArtTherapy">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NonpharmacologicalIntervention"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistantInNursing -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistantInNursing">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#HealthCareProfessional"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistingWithActivityOfDailyLiving -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistingWithActivityOfDailyLiving">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NonpharmacologicalIntervention"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistingWithContinenceCare -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistingWithContinenceCare">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistingWithActivityOfDailyLiving"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistingWithEating -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistingWithEating">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistingWithActivityOfDailyLiving"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistingWithMobility -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistingWithMobility">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistingWithActivityOfDailyLiving"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistingWithPersonalGrooming -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistingWithPersonalGrooming">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistingWithActivityOfDailyLiving"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistingWithPersonalHygiene -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistingWithPersonalHygiene">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistingWithActivityOfDailyLiving"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistingWithSleep -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistingWithSleep">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#AssistingWithActivityOfDailyLiving"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BackgroundOfPerson -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BackgroundOfPerson">
+        <rdfs:comment xml:lang="en">Background Of Person refers to the background information of a person.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BehaviouralAndPsychologicalSymptomsOfDementia -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BehaviouralAndPsychologicalSymptomsOfDementia">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaSymptom"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BehaviouralIntervention -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BehaviouralIntervention">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NonpharmacologicalIntervention"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#CallingOut -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#CallingOut">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BehaviouralAndPsychologicalSymptomsOfDementia"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Caregiver -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Caregiver">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#caresFor"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PersonWithDementia"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ChangeInPersonality -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ChangeInPersonality">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaSymptom"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ChangeInProblemSolvingAbility -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ChangeInProblemSolvingAbility">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#CognitiveImpairment"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#CognitiveImpairment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#CognitiveImpairment">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaSymptom"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#CognitiveRehabilitation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#CognitiveRehabilitation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NonpharmacologicalIntervention"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#CognitiveStimulationTherapy -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#CognitiveStimulationTherapy">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NonpharmacologicalIntervention"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Crying -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Crying">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BehaviouralAndPsychologicalSymptomsOfDementia"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Cursing -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Cursing">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Agitation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DecreasedJudgement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DecreasedJudgement">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#CognitiveImpairment"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Delusion -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Delusion">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BehaviouralAndPsychologicalSymptomsOfDementia"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Dementia -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Dementia">
+        <rdfs:comment xml:lang="en">Dementia describes a collection of symptoms caused by disorders affecting the brain. It is not one specific disease.</rdfs:comment>
+        <rdfs:label xml:lang="en">Dementia</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareActivity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareActivity">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasDementiaCareOutcome"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareOutcome"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasTargetPerson"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasTime"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="en">Dementia Care Activity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareGoal -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareGoal">
+        <rdfs:label xml:lang="en">Management Goal for Dementia</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareIntervention -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareIntervention">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareActivity"/>
+        <rdfs:label xml:lang="en">Dementia Management Approach</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareOutcome -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareOutcome">
+        <rdfs:comment xml:lang="en">Outcome Of Dementia Care</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCarePlanDevelopment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCarePlanDevelopment">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareActivity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaEtiology -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaEtiology">
+        <rdfs:comment xml:lang="en">It refers to the causes and origins of dementia.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaImpact -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaImpact">
+        <rdfs:comment xml:lang="en">Dementia Impact refers to the various consequences and effects that dementia has on individuals living with the condition, their family members, and society.</rdfs:comment>
+        <rdfs:label xml:lang="en">Dementia Impact</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaSymptom -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaSymptom">
+        <rdfs:label xml:lang="en">Dementia Symptom</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DemographicInformation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DemographicInformation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BackgroundOfPerson"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Depression -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Depression">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BehaviouralAndPsychologicalSymptomsOfDementia"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DifficultyFindingObject -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DifficultyFindingObject">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MisplacingThing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DifficultyPerformingActivityOfDailyLiving -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DifficultyPerformingActivityOfDailyLiving">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaSymptom"/>
+        <rdfs:comment xml:lang="en">It refers to the difficulty for a person to perform a set of essential everyday tasks and activities to take care of oneself and maintain own overall well-being, such as personal hygiene, dressing, eating, toileting, and transferring.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DifficultyWithDecisionMaking -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DifficultyWithDecisionMaking">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#CognitiveImpairment"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DifficultyWithPlanning -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DifficultyWithPlanning">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#CognitiveImpairment"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DifficultyWithSpeech -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DifficultyWithSpeech">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ProblemWithLanguage"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DifficultyWithWriting -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DifficultyWithWriting">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ProblemWithLanguage"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Disinhibition -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Disinhibition">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BehaviouralAndPsychologicalSymptomsOfDementia"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Disorientation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Disorientation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#CognitiveImpairment"/>
+        <rdfs:comment xml:lang="en">Disorientation refers to a state of being lost, confused, or uncertain about an individual&apos;s surroundings, time, place, or situation.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DisorientationToPlace -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DisorientationToPlace">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Disorientation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DisorientationToTime -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DisorientationToTime">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Disorientation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#EnvironmentalModification -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#EnvironmentalModification">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NonpharmacologicalIntervention"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Euphoria -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Euphoria">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BehaviouralAndPsychologicalSymptomsOfDementia"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ExerciseTherapy -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ExerciseTherapy">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NonpharmacologicalIntervention"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#FamilyMember -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#FamilyMember">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Caregiver"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Gender -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Gender">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DemographicInformation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Habit -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Habit">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BackgroundOfPerson"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Hallucination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Hallucination">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BehaviouralAndPsychologicalSymptomsOfDementia"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#HealthCareProfessional -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#HealthCareProfessional">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Caregiver"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Lifestyle -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Lifestyle">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BackgroundOfPerson"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#LossOfInitiative -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#LossOfInitiative">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ChangeInPersonality"/>
+        <rdfs:comment xml:lang="en">Lost interest in previously enjoyed activities.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Massage -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Massage">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#SensoryStimulation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MedicalDoctor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MedicalDoctor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#HealthCareProfessional"/>
+        <rdfs:comment xml:lang="en">Physician</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MedicalHistory -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MedicalHistory">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BackgroundOfPerson"/>
+        <rdfs:comment xml:lang="en">It refers to the information about past and current medical problems, family medical history, any medications being taken.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Medication -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Medication">
+        <rdfs:label xml:lang="en">Medication</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MedicationDosageAdjustment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MedicationDosageAdjustment">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Pharmacologicalntervention"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MedicationPrescribing -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MedicationPrescribing">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Pharmacologicalntervention"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MemoryLoss -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MemoryLoss">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#CognitiveImpairment"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MisplacingThing -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MisplacingThing">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#CognitiveImpairment"/>
+        <rdfs:comment xml:lang="en">It refers to the act of unintentionally putting objects in the wrong place or losing track of where one has placed them.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MusicTherapy -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MusicTherapy">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#SensoryStimulation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Neuropsychologist -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Neuropsychologist">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#HealthCareProfessional"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NonpharmacologicalIntervention -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NonpharmacologicalIntervention">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareIntervention"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Nurse -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Nurse">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#HealthCareProfessional"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NutritionalIntervention -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NutritionalIntervention">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NonpharmacologicalIntervention"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#OccupationalTherapist -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#OccupationalTherapist">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#HealthCareProfessional"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#OccupationalTherapy -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#OccupationalTherapy">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NonpharmacologicalIntervention"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Pacing -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Pacing">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BehaviouralAndPsychologicalSymptomsOfDementia"/>
+        <rdfs:comment xml:lang="en">Pacing involves repeatedly walking back and forth or in a circular pattern within a confined area. This behaviour can be continuous and repetitive.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#conducts"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareActivity"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasBackground"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BackgroundOfPerson"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasCareGoal"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareGoal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#providesBackgroundInformation"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BackgroundOfPerson"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="en">Person</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PersonWithDementia -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PersonWithDementia">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Person"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasDementia"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Dementia"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#hasFamilyMember"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#FamilyMember"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PetTherapy -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PetTherapy">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NonpharmacologicalIntervention"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Pharmacologicalntervention -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Pharmacologicalntervention">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareIntervention"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PhysicalRestraint -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PhysicalRestraint">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NonpharmacologicalIntervention"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Preference -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Preference">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BackgroundOfPerson"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ProblemWithAbstractThinking -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ProblemWithAbstractThinking">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#CognitiveImpairment"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ProblemWithLanguage -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ProblemWithLanguage">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#CognitiveImpairment"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Psychiatrist -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Psychiatrist">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#HealthCareProfessional"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PsychosocialIntervention -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PsychosocialIntervention">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NonpharmacologicalIntervention"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PuttingObjectInUnusualPlace -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PuttingObjectInUnusualPlace">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MisplacingThing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#RealityOrientationTherapy -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#RealityOrientationTherapy">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NonpharmacologicalIntervention"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ReducedConcentration -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ReducedConcentration">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#CognitiveImpairment"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ReminiscenceTherapy -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ReminiscenceTherapy">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NonpharmacologicalIntervention"/>
+        <rdfs:comment xml:lang="en">Reminiscence therapy involves encouraging individuals, often seniors or those with cognitive impairments, to recall and share their past experiences, memories, and life events, typically through guided discussions or activities, e.g., looking at photo albums.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#RepetitiveSpeech -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#RepetitiveSpeech">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Agitation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Restlessness -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Restlessness">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BehaviouralAndPsychologicalSymptomsOfDementia"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Screaming -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Screaming">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BehaviouralAndPsychologicalSymptomsOfDementia"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#SensoryStimulation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#SensoryStimulation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NonpharmacologicalIntervention"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#SleepIntervention -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#SleepIntervention">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NonpharmacologicalIntervention"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Sleeplessness -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Sleeplessness">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BehaviouralAndPsychologicalSymptomsOfDementia"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ValidationTherapy -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ValidationTherapy">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#NonpharmacologicalIntervention"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Wandering -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Wandering">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BehaviouralAndPsychologicalSymptomsOfDementia"/>
+        <rdfs:comment xml:lang="en">Wandering involves aimlessly moving about, often with no clear purpose or destination. An individual may walk around a room, building, or outdoor area without a specific goal.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#WithdrawalFromSocialActivity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#WithdrawalFromSocialActivity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ChangeInPersonality"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#WithdrawalFromWork -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#WithdrawalFromWork">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ChangeInPersonality"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Alzheimer -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Alzheimer">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Dementia"/>
+        <DementiaOntology:isDementiaOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <rdfs:comment xml:lang="en">Ali moradi</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BitingBehaviourHasBecomeLessFrequent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BitingBehaviourHasBecomeLessFrequent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareOutcome"/>
+        <DementiaOntology:isDementiaCareOutcomeOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrJerry"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Zhenyu</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BitingOtherPeople -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BitingOtherPeople">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Aggression"/>
+        <DementiaOntology:isDementiaSymptomOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrJerry"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Zhenyu</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DifficultyWithUsingToilet -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DifficultyWithUsingToilet">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DifficultyPerformingActivityOfDailyLiving"/>
+        <DementiaOntology:isDementiaSymptomOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrJerry"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Zhenyu</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Dr.AdamDone -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Dr.AdamDone">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MedicalDoctor"/>
+        <DementiaOntology:caresFor rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:hasName>Adam Done</DementiaOntology:hasName>
+        <DementiaOntology:hasPhoneNumber>0412222222</DementiaOntology:hasPhoneNumber>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DrMa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DrMa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MedicalDoctor"/>
+        <DementiaOntology:caresFor rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrJerry"/>
+        <DementiaOntology:conducts rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PrescribingRisperidone"/>
+        <DementiaOntology:hasName>Ma Hu</DementiaOntology:hasName>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Zhenyu</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#EliminatingBiting -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#EliminatingBiting">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareGoal"/>
+        <DementiaOntology:isCareGoalOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrJerry"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Zhenyu</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Female -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Female">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Gender"/>
+        <DementiaOntology:isGenderOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali Moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#LessAgitated -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#LessAgitated">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareOutcome"/>
+        <DementiaOntology:isDementiaCareOutcomeOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Lily -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Lily">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#FamilyMember"/>
+        <DementiaOntology:caresFor rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrJerry"/>
+        <DementiaOntology:isFamilyMemberOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrJerry"/>
+        <DementiaOntology:hasName>Lily Card</DementiaOntology:hasName>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Zhenyu</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Male -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Male">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Gender"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Zhenyu</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MissAnn -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MissAnn">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Nurse"/>
+        <DementiaOntology:caresFor rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrJerry"/>
+        <DementiaOntology:caresFor rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:conducts rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PaintingActivity"/>
+        <DementiaOntology:hasName>Ann Sugar</DementiaOntology:hasName>
+        <DementiaOntology:hasPhoneNumber>0412111111</DementiaOntology:hasPhoneNumber>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MoreEngagedInTheSurroundings -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MoreEngagedInTheSurroundings">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareOutcome"/>
+        <DementiaOntology:isDementiaCareOutcomeOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrJerry -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrJerry">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PersonWithDementia"/>
+        <DementiaOntology:hasCareGoal rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#EliminatingBiting"/>
+        <DementiaOntology:hasDementia rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#VascularDementia"/>
+        <DementiaOntology:hasDementiaCareOutcome rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BitingBehaviourHasBecomeLessFrequent"/>
+        <DementiaOntology:hasDementiaSymptom rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#BitingOtherPeople"/>
+        <DementiaOntology:hasDementiaSymptom rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DifficultyWithUsingToilet"/>
+        <DementiaOntology:hasFamilyMember rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Lily"/>
+        <DementiaOntology:hasGender rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Male"/>
+        <DementiaOntology:hasMedication rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Risperidone"/>
+        <DementiaOntology:isCaredBy rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DrMa"/>
+        <DementiaOntology:isCaredBy rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Lily"/>
+        <DementiaOntology:isCaredBy rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MissAnn"/>
+        <DementiaOntology:isTargetPersonOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PaintingActivity"/>
+        <DementiaOntology:isTargetPersonOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PrescribingRisperidone"/>
+        <DementiaOntology:hasAge rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">85</DementiaOntology:hasAge>
+        <DementiaOntology:hasName>Jerry Tom</DementiaOntology:hasName>
+        <DementiaOntology:hasPhoneNumber>0412666666</DementiaOntology:hasPhoneNumber>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Zhenyu</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Mr_Smith -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Mr_Smith">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#FamilyMember"/>
+        <DementiaOntology:isFamilyMemberOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:hasName>David Smith</DementiaOntology:hasName>
+        <DementiaOntology:hasPhoneNumber>0412333333</DementiaOntology:hasPhoneNumber>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PersonWithDementia"/>
+        <DementiaOntology:hasCareGoal rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#enhancing_the_cognitive_function"/>
+        <DementiaOntology:hasCareGoal rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#improving_quality_of_life"/>
+        <DementiaOntology:hasCareGoal rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#reducing_frequency_of_agitation"/>
+        <DementiaOntology:hasCareGoal rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#reducing_frequency_of_pacing"/>
+        <DementiaOntology:hasDementia rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Alzheimer"/>
+        <DementiaOntology:hasDementiaCareOutcome rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#LessAgitated"/>
+        <DementiaOntology:hasDementiaCareOutcome rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MoreEngagedInTheSurroundings"/>
+        <DementiaOntology:hasDementiaCareOutcome rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PacesLessFrequently"/>
+        <DementiaOntology:hasDementiaSymptom rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#difficulties_with_washing_her_hands"/>
+        <DementiaOntology:hasDementiaSymptom rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#not_knowing_the_current_time"/>
+        <DementiaOntology:hasDementiaSymptom rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#pacing_within_bedroom"/>
+        <DementiaOntology:hasDementiaSymptom rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#forgetting_husband&apos;s_name"/>
+        <DementiaOntology:hasDementiaSymptom rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#keeping_asking_the_same_question_“What_time_is_it?”"/>
+        <DementiaOntology:hasFamilyMember rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Mr_Smith"/>
+        <DementiaOntology:hasGender rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Female"/>
+        <DementiaOntology:hasMedication rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#olanzapine"/>
+        <DementiaOntology:isCaredBy rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Dr.AdamDone"/>
+        <DementiaOntology:isCaredBy rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MissAnn"/>
+        <DementiaOntology:isTargetPersonOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PrescribingOlanzapine"/>
+        <DementiaOntology:isTargetPersonOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ProvidingFamiliarObjects"/>
+        <DementiaOntology:isTargetPersonOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#UsingNaturalLighting"/>
+        <DementiaOntology:isTargetPersonOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#looking_at_photo_albums"/>
+        <DementiaOntology:isTargetPersonOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#minimising_noise"/>
+        <DementiaOntology:isTargetPersonOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#listening_to_Wolfgang_Mozart’s_music"/>
+        <DementiaOntology:hasAge rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">80</DementiaOntology:hasAge>
+        <DementiaOntology:hasName>Lucy Smith</DementiaOntology:hasName>
+        <DementiaOntology:hasPhoneNumber>0412123456</DementiaOntology:hasPhoneNumber>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PacesLessFrequently -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PacesLessFrequently">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareOutcome"/>
+        <DementiaOntology:isDementiaCareOutcomeOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PaintingActivity -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PaintingActivity">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ArtTherapy"/>
+        <DementiaOntology:hasTargetPerson rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrJerry"/>
+        <DementiaOntology:isConductedBy rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MissAnn"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Zhenyu</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PrescribingOlanzapine -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PrescribingOlanzapine">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MedicationPrescribing"/>
+        <DementiaOntology:hasTargetPerson rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:isConductedBy rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Dr.AdamDone"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PrescribingRisperidone -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#PrescribingRisperidone">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MedicationPrescribing"/>
+        <DementiaOntology:hasTargetPerson rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrJerry"/>
+        <DementiaOntology:isConductedBy rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DrMa"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Zhenyu</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ProvidingFamiliarObjects -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ProvidingFamiliarObjects">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#EnvironmentalModification"/>
+        <DementiaOntology:hasTargetPerson rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:isConductedBy rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MissAnn"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Risperidone -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Risperidone">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Medication"/>
+        <DementiaOntology:isMedicationOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrJerry"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Zhenyu</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#UsingNaturalLighting -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#UsingNaturalLighting">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#EnvironmentalModification"/>
+        <DementiaOntology:hasTargetPerson rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:isConductedBy rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MissAnn"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#VascularDementia -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#VascularDementia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Dementia"/>
+        <DementiaOntology:isDementiaOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrJerry"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Zhenyu</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#difficulties_with_washing_her_hands -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#difficulties_with_washing_her_hands">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DifficultyPerformingActivityOfDailyLiving"/>
+        <DementiaOntology:isDementiaSymptomOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#enhancing_the_cognitive_function -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#enhancing_the_cognitive_function">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareGoal"/>
+        <DementiaOntology:isCareGoalOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#improving_quality_of_life -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#improving_quality_of_life">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareGoal"/>
+        <DementiaOntology:isCareGoalOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#looking_at_photo_albums -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#looking_at_photo_albums">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#ReminiscenceTherapy"/>
+        <DementiaOntology:hasTargetPerson rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:isConductedBy rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MissAnn"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#minimising_noise -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#minimising_noise">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#EnvironmentalModification"/>
+        <DementiaOntology:hasTargetPerson rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:isConductedBy rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MissAnn"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#not_knowing_the_current_time -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#not_knowing_the_current_time">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DisorientationToTime"/>
+        <DementiaOntology:isDementiaSymptomOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#olanzapine -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#olanzapine">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Medication"/>
+        <DementiaOntology:isMedicationOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#pacing_within_bedroom -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#pacing_within_bedroom">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#Pacing"/>
+        <DementiaOntology:isDementiaSymptomOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#reducing_frequency_of_agitation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#reducing_frequency_of_agitation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareGoal"/>
+        <DementiaOntology:isCareGoalOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:dataEntryPerson>Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#reducing_frequency_of_pacing -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#reducing_frequency_of_pacing">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#DementiaCareGoal"/>
+        <DementiaOntology:isCareGoalOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#forgetting_husband&apos;s_name -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#forgetting_husband&apos;s_name">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MemoryLoss"/>
+        <DementiaOntology:isDementiaSymptomOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#keeping_asking_the_same_question_“What_time_is_it?” -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#keeping_asking_the_same_question_“What_time_is_it?”">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#RepetitiveSpeech"/>
+        <DementiaOntology:isDementiaSymptomOf rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:dataEntryPerson xml:lang="en">Ali moradi</DementiaOntology:dataEntryPerson>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#listening_to_Wolfgang_Mozart’s_music -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#listening_to_Wolfgang_Mozart’s_music">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MusicTherapy"/>
+        <DementiaOntology:hasTargetPerson rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MrsSmith"/>
+        <DementiaOntology:isConductedBy rdf:resource="http://www.semanticweb.org/zhenyuzhang/ontologies/2023/DementiaOntology#MissAnn"/>
+        <rdfs:comment xml:lang="en">Ali moradi</rdfs:comment>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.25.2023-02-15T19:15:49Z) https://github.com/owlcs/owlapi -->
+
